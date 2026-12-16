@@ -35,7 +35,7 @@ and a static tester page.
 ## Tech Stack
 
 - **Java 21** - Latest LTS version
-- **Spring Boot 3** - Web, Actuator
+- **Spring Boot 4** - Web, Actuator
 - **springdoc-openapi** - Swagger UI & OpenAPI 3
 - **Datafaker** - Realistic fake data generation
 - **Easy Random** - Random object generation
