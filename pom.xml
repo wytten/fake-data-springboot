@@ -5,7 +5,7 @@
    <parent>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-starter-parent</artifactId>
-      <version>4.1.2</version>
+      <version>4.1.4</version>
       <relativePath/>
    </parent>
 
@@ -15,11 +15,6 @@
 
    <properties>
       <java.version>21</java.version>
-      <!-- Override Spring Boot's managed Jackson 3 version (security fix) until a newer Boot release picks it up -->
-      <jackson-bom.version>3.1.8</jackson-bom.version>
-      <!-- Same for Jackson 2 (com.fasterxml), still pulled in by springdoc via swagger-core -->
-      <jackson-2-bom.version>2.21.9</jackson-2-bom.version>
-      <spring-framework.version>7.0.11</spring-framework.version>
       <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
       <springdoc.version>3.2.1</springdoc.version>
       <datafaker.version>2.5.1</datafaker.version>
